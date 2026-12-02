@@ -20,7 +20,7 @@ Marketplace oficial do **transito-adv-os** (IA Combativa).
 ## Instalação
 
 1. Settings → Plugins → Pessoal → **+**
-2. Cole: `https://github.com/sbroggioadv/transito-adv-os-marketplace`
+2. Cole: `https://github.com/Ia-Combativa-Market-Place/transito-adv-os-marketplace`
 3. Instale `transito-adv-os`
 4. `/start-transito` → `/transito-master`
 
